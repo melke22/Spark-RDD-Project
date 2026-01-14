@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.vscode/
+.DS_Store
+dist/
+build/
+*.egg-info/
+*.log
+.pytest_cache/
+pip-wheel-metadata/
+.idea/
+*.pytest_cache/
