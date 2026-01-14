@@ -1,0 +1,10 @@
+OrderID,CustomerID,Product,Category,Quantity,Price
+101,1,laptop,electronics,1,"95,000"
+102,2,phone,electronics,2,"50,000"
+103,3,shoes,Fashion,4,15000
+104,4,mouse,electronics,1,1500
+105,5,t-shirt,Fashion,5,1800
+106,6,jeans,Fashion,7,8500
+107,7,headphone,electronics,3,5600
+108,8,mixer,Home,1,5000
+109,9,car,electronics,2,"50,00,000"
